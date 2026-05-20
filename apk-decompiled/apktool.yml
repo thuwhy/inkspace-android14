@@ -1,0 +1,272 @@
+version: 2.9.3
+apkFileName: Inkspace-4.5.2.2.zip
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 34
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 24050202
+  versionName: 4.5.2.2
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  LICENSE-junit.txt: 8
+  build-data.properties: 8
+  firebase-abt.properties: 8
+  firebase-analytics-ktx.properties: 8
+  firebase-analytics.properties: 8
+  firebase-annotations.properties: 8
+  firebase-common-ktx.properties: 8
+  firebase-common.properties: 8
+  firebase-components.properties: 8
+  firebase-config.properties: 8
+  firebase-core.properties: 8
+  firebase-crashlytics.properties: 8
+  firebase-datatransport.properties: 8
+  firebase-encoders-json.properties: 8
+  firebase-encoders-proto.properties: 8
+  firebase-encoders.properties: 8
+  firebase-iid-interop.properties: 8
+  firebase-inappmessaging-ktx.properties: 8
+  firebase-inappmessaging.properties: 8
+  firebase-installations-interop.properties: 8
+  firebase-installations.properties: 8
+  firebase-measurement-connector.properties: 8
+  firebase-messaging-ktx.properties: 8
+  firebase-messaging.properties: 8
+  firebase-perf.properties: 8
+  play-services-ads-identifier.properties: 8
+  play-services-analytics-impl.properties: 8
+  play-services-analytics.properties: 8
+  play-services-base.properties: 8
+  play-services-basement.properties: 8
+  play-services-cloud-messaging.properties: 8
+  play-services-location.properties: 8
+  play-services-measurement-api.properties: 8
+  play-services-measurement-base.properties: 8
+  play-services-measurement-impl.properties: 8
+  play-services-measurement-sdk-api.properties: 8
+  play-services-measurement-sdk.properties: 8
+  play-services-measurement.properties: 8
+  play-services-places-placereport.properties: 8
+  play-services-stats.properties: 8
+  play-services-tagmanager-api.properties: 8
+  play-services-tagmanager-v4-impl.properties: 8
+  play-services-tagmanager.properties: 8
+  play-services-tasks.properties: 8
+  protolite-well-known-types.properties: 8
+  transport-api.properties: 8
+  transport-backend-cct.properties: 8
+  transport-runtime.properties: 8
+  stamp-cert-sha256: 8
+  com/tom_roush/fontbox/resources/cmap/83pv-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/90ms-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/90ms-RKSJ-V: 8
+  com/tom_roush/fontbox/resources/cmap/90msp-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/90msp-RKSJ-V: 8
+  com/tom_roush/fontbox/resources/cmap/90pv-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/90pv-RKSJ-V: 8
+  com/tom_roush/fontbox/resources/cmap/Add-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/Add-RKSJ-V: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-0: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-1: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-3: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-4: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-5: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-6: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-CNS1-UCS2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-0: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-1: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-3: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-4: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-5: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-GB1-UCS2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-0: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-1: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-3: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-4: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-5: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-6: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan1-UCS2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Japan2-0: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Korea1-0: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Korea1-1: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Korea1-2: 8
+  com/tom_roush/fontbox/resources/cmap/Adobe-Korea1-UCS2: 8
+  com/tom_roush/fontbox/resources/cmap/B5pc-H: 8
+  com/tom_roush/fontbox/resources/cmap/B5pc-V: 8
+  com/tom_roush/fontbox/resources/cmap/CNS-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/CNS-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/ETen-B5-H: 8
+  com/tom_roush/fontbox/resources/cmap/ETen-B5-V: 8
+  com/tom_roush/fontbox/resources/cmap/ETenms-B5-H: 8
+  com/tom_roush/fontbox/resources/cmap/ETenms-B5-V: 8
+  com/tom_roush/fontbox/resources/cmap/EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/Ext-RKSJ-H: 8
+  com/tom_roush/fontbox/resources/cmap/Ext-RKSJ-V: 8
+  com/tom_roush/fontbox/resources/cmap/GB-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/GB-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/GBK-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/GBK-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/GBK2K-H: 8
+  com/tom_roush/fontbox/resources/cmap/GBK2K-V: 8
+  com/tom_roush/fontbox/resources/cmap/GBKp-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/GBKp-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/GBpc-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/GBpc-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/HKscs-B5-H: 8
+  com/tom_roush/fontbox/resources/cmap/HKscs-B5-V: 8
+  com/tom_roush/fontbox/resources/cmap/Identity-H: 8
+  com/tom_roush/fontbox/resources/cmap/Identity-V: 8
+  com/tom_roush/fontbox/resources/cmap/KSC-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/KSC-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/KSCms-UHC-H: 8
+  com/tom_roush/fontbox/resources/cmap/KSCms-UHC-HW-H: 8
+  com/tom_roush/fontbox/resources/cmap/KSCms-UHC-HW-V: 8
+  com/tom_roush/fontbox/resources/cmap/KSCms-UHC-V: 8
+  com/tom_roush/fontbox/resources/cmap/KSCpc-EUC-H: 8
+  com/tom_roush/fontbox/resources/cmap/KSCpc-EUC-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniCNS-UCS2-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniCNS-UCS2-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniCNS-UTF16-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniCNS-UTF16-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniGB-UCS2-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniGB-UCS2-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniGB-UTF16-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniGB-UTF16-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UCS2-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UCS2-HW-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UCS2-HW-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UCS2-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UTF16-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniJIS-UTF16-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniKS-UCS2-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniKS-UCS2-V: 8
+  com/tom_roush/fontbox/resources/cmap/UniKS-UTF16-H: 8
+  com/tom_roush/fontbox/resources/cmap/UniKS-UTF16-V: 8
+  com/tom_roush/pdfbox/resources/afm/Courier-Bold.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Courier-BoldOblique.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Courier-Oblique.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Courier.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Helvetica-Bold.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Helvetica-BoldOblique.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Helvetica-Oblique.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Helvetica.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Symbol.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Times-Bold.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Times-BoldItalic.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Times-Italic.afm: 8
+  com/tom_roush/pdfbox/resources/afm/Times-Roman.afm: 8
+  com/tom_roush/pdfbox/resources/afm/ZapfDingbats.afm: 8
+  com/tom_roush/pdfbox/resources/glyphlist/additional.txt: 8
+  com/tom_roush/pdfbox/resources/glyphlist/glyphlist.txt: 8
+  com/tom_roush/pdfbox/resources/glyphlist/zapfdingbats.txt: 8
+  com/tom_roush/pdfbox/resources/ttf/LiberationSans-Regular.ttf: 8
+  google/protobuf/any.proto: 8
+  google/protobuf/api.proto: 8
+  google/protobuf/duration.proto: 8
+  google/protobuf/empty.proto: 8
+  google/protobuf/field_mask.proto: 8
+  google/protobuf/source_context.proto: 8
+  google/protobuf/struct.proto: 8
+  google/protobuf/timestamp.proto: 8
+  google/protobuf/type.proto: 8
+  google/protobuf/wrappers.proto: 8
+  junit/runner/logo.gif: 0
+  junit/runner/smalllogo.gif: 0
+  okhttp3/internal/publicsuffix/NOTICE: 8
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: 0
+  org/spongycastle/x509/CertPathReviewerMessages.properties: 8
+  org/spongycastle/x509/CertPathReviewerMessages_de.properties: 8
+  org/threeten/bp/format/ChronologyText.properties: 8
+doNotCompress:
+- resources.arsc
+- META-INF/androidx.activity_activity-ktx.version
+- META-INF/androidx.activity_activity.version
+- META-INF/androidx.annotation_annotation-experimental.version
+- META-INF/androidx.appcompat_appcompat-resources.version
+- META-INF/androidx.appcompat_appcompat.version
+- META-INF/androidx.arch.core_core-runtime.version
+- META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version
+- META-INF/androidx.browser_browser.version
+- META-INF/androidx.cardview_cardview.version
+- META-INF/androidx.coordinatorlayout_coordinatorlayout.version
+- META-INF/androidx.core_core-ktx.version
+- META-INF/androidx.core_core.version
+- META-INF/androidx.cursoradapter_cursoradapter.version
+- META-INF/androidx.customview_customview.version
+- META-INF/androidx.databinding_viewbinding.version
+- META-INF/androidx.documentfile_documentfile.version
+- META-INF/androidx.drawerlayout_drawerlayout.version
+- META-INF/androidx.dynamicanimation_dynamicanimation.version
+- META-INF/androidx.exifinterface_exifinterface.version
+- META-INF/androidx.fragment_fragment-ktx.version
+- META-INF/androidx.fragment_fragment.version
+- META-INF/androidx.interpolator_interpolator.version
+- META-INF/androidx.legacy_legacy-support-core-ui.version
+- META-INF/androidx.legacy_legacy-support-core-utils.version
+- META-INF/androidx.legacy_legacy-support-v4.version
+- META-INF/androidx.lifecycle_lifecycle-extensions.version
+- META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version
+- META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+- META-INF/androidx.lifecycle_lifecycle-livedata.version
+- META-INF/androidx.lifecycle_lifecycle-process.version
+- META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version
+- META-INF/androidx.lifecycle_lifecycle-runtime.version
+- META-INF/androidx.lifecycle_lifecycle-service.version
+- META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version
+- META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version
+- META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+- META-INF/androidx.loader_loader.version
+- META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version
+- META-INF/androidx.media_media.version
+- META-INF/androidx.navigation_navigation-common-ktx.version
+- META-INF/androidx.navigation_navigation-common.version
+- META-INF/androidx.navigation_navigation-fragment-ktx.version
+- META-INF/androidx.navigation_navigation-fragment.version
+- META-INF/androidx.navigation_navigation-runtime-ktx.version
+- META-INF/androidx.navigation_navigation-runtime.version
+- META-INF/androidx.navigation_navigation-ui-ktx.version
+- META-INF/androidx.navigation_navigation-ui.version
+- META-INF/androidx.paging_paging-runtime-ktx.version
+- META-INF/androidx.paging_paging-runtime.version
+- META-INF/androidx.preference_preference-ktx.version
+- META-INF/androidx.preference_preference.version
+- META-INF/androidx.print_print.version
+- META-INF/androidx.recyclerview_recyclerview.version
+- META-INF/androidx.room_room-ktx.version
+- META-INF/androidx.room_room-runtime.version
+- META-INF/androidx.savedstate_savedstate.version
+- META-INF/androidx.security_security-crypto.version
+- META-INF/androidx.slidingpanelayout_slidingpanelayout.version
+- META-INF/androidx.sqlite_sqlite-framework.version
+- META-INF/androidx.sqlite_sqlite.version
+- META-INF/androidx.startup_startup-runtime.version
+- META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version
+- META-INF/androidx.tracing_tracing.version
+- META-INF/androidx.transition_transition.version
+- META-INF/androidx.vectordrawable_vectordrawable-animated.version
+- META-INF/androidx.vectordrawable_vectordrawable.version
+- META-INF/androidx.versionedparcelable_versionedparcelable.version
+- META-INF/androidx.viewpager2_viewpager2.version
+- META-INF/androidx.viewpager_viewpager.version
+- META-INF/androidx.work_work-runtime-ktx.version
+- META-INF/androidx.work_work-runtime.version
+- META-INF/com.google.android.material_material.version
+- META-INF/services/io.grpc.ManagedChannelProvider
+- META-INF/services/io.grpc.NameResolverProvider
+- png
+- res/raw/r_1467991588238_1.raw

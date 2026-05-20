@@ -1,0 +1,37 @@
+# Build outputs
+*.apk
+*.jks
+*.exe
+*.zip
+
+# IDE files
+.idea/
+*.iml
+
+# Git files
+.git/
+
+# Build directories
+build/
+out/
+apk_modify/
+inkspace_decompiled/
+inkspace_full/
+inkspace_full_build/
+
+# SDK directories
+android-sdk/
+jdk*/
+gradle-*/
+jadx/
+apktool/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Apktool decompiled - exclude compiled files but keep config
+apk-decompiled/smali*/
+apk-decompiled/assets/
+apk-decompiled/lib/
+apk-decompiled/res/
